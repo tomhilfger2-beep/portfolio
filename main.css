@@ -80,6 +80,7 @@ header:hover {
 .hero__photo {
     border-radius: 30px;
     padding-top: 10px;
+    transition: all 0.6s ease-in;
     justify-content: center;
 }
 
@@ -427,7 +428,7 @@ a {
     background: linear-gradient(120deg,
             transparent,
             rgba(56, 219, 243, 0.3),
-            transparent);
+    transparent);
     opacity: 0;
     transition: 0.4s;
 }
@@ -504,7 +505,7 @@ a {
     padding-left: 120px;
 }
 
-.pdp{
+.pdp {
     color: aqua;
 }
 
@@ -636,7 +637,7 @@ a {
 
 }
 
-.my__p{
+.my__p {
     color: white;
 }
 
